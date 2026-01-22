@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;MobCtx.xml&apos; to &apos;Mobile/src&apos;&#x0D;&#x0A;- Original project: &apos;Mobile&apos;&#x0D;&#x0A;- Destination element: &apos;Mobile/src&apos;&#x0D;&#x0A;- Original element: &apos;MobCtx.xml&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move file" destination="/src" element1="MobCtx.xml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1761973293434" units="0" version="1.0"/>
+</session>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taglib xmlns="http://www.oracle.com/technetwork/java/index.html"
+        xmlns:xsi="www.w3.org"
+        xsi:schemaLocation="http://www.oracle.com/webfolder/technetwork/jsc/xml/ns/j2ee/web-jsptaglibrary_2_0.xsd"
+        version="2.0">
+        
+        <tlib-version>1.0</tlib-version>
+        <short-name>mytags</short-name>
+        <uri>/WEB-INF/tlds/myTags.tdl</uri>
+        <tag>
+        	<name>met</name>
+        	<tag-class>edu.met.p1.MyTagHandler</tag-class>
+        	<body-content>This is Empty</body-content>
+        </tag>
+        <tag>
+        	<name>datetag</name>
+        	<tag-class>edu.met.p1.DateTag</tag-class>
+        	<body-content>Current Date</body-content>
+        </tag>
+ </taglib>

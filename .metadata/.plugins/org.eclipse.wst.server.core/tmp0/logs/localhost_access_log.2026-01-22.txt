@@ -1,0 +1,4 @@
+127.0.0.1 - - [22/Jan/2026:11:36:03 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:11:36:03 +0530] "GET /R2StudentResultPassAndFail/result.jsp HTTP/1.1" 200 290
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:11:36:03 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:11:36:09 +0530] "POST /R2StudentResultPassAndFail/result.jsp HTTP/1.1" 200 383

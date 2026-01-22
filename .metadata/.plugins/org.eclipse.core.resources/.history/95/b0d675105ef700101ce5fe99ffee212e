@@ -1,0 +1,8 @@
+package edu.met.p1;
+
+import org.aspectj.lang.annotation.Aspect;
+
+@Aspect
+public class BankAspect {
+	
+}

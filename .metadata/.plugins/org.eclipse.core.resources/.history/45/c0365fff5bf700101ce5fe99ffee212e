@@ -1,0 +1,16 @@
+package edu.met.p1;
+
+import org.aspectj.lang.annotation.Aspect;
+
+@Aspect
+public class BankAspect {
+	int acNo;
+	String acName;
+	double balance;
+	
+	public void deposit(double amt)
+	{
+		this.balance += amt;
+		System.out.println("Deposited");
+	}
+}

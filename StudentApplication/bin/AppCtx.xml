@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans 
+    xmlns="http://www.springframework.org/schema/beans"  
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+    xmlns:p="http://www.springframework.org/schema/p"  
+    xsi:schemaLocation="http://www.springframework.org/schema/beans  
+               http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+              
+	<bean id="Address" class="edu.met.p1.AddressBean">
+		<property name="street" value="1st Street" />
+		<property name="city" value="Mumbai" />
+		<property name="state" value="Maharashtra" />
+	</bean>
+	
+	<bean id="Student" class="edu.met.p1.StudentBean" init-method="init" destroy-method="destroy">
+		<constructor-arg index="0" value="100" />
+		<constructor-arg index="1" value="Mukund" />
+		<constructor-arg index="2" >
+			<ref bean="Address" />
+		</constructor-arg>
+	</bean>
+ </beans>
